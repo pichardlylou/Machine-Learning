@@ -43,33 +43,6 @@ The raw pose logs were:
 
 The final dataset is stored as `dataset_ml_ready.csv`.
 
-## Project Structure
-
-camera-position-ml/
-│
-├── data/
-│ └── dataset_ml_ready.csv
-│
-├── notebooks/
-│ ├── Etape_1.ipynb # Data preparation and exploration
-│ ├── Etape_2.ipynb # Baseline regression models
-│ └── Etape_3.ipynb # Model optimization and ensemble
-│
-├── figures/
-│ ├── trajectory_3d.png
-│ ├── correlation_matrix.png
-│ ├── trajectory_colored.png
-│ ├── velocity_analysis.png
-│ ├── prediction_scatter.png
-│ ├── feature_importance.png
-│ └── model_comparison.png
-│
-├── report/
-│ └── report.tex # LaTeX report
-│
-├── requirements.txt
-└── README.md
-
 ## Methodology
 
 The project is organized into three main stages.
